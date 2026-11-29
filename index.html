@@ -1,12 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Logica de programação</title>
-</head>
-<body>
-    
+  </head>
+  <body>
+    <h1>Testes de lógica de programação</h1>
+    <div class="ePositivo">
+      <h2>Teste 1, é positivo?</h2>
+      <label for="">Digite um número</label>
+      <input type="number" id="num" />
+      <button onclick="ePositivo()">Confirmar</button>
+      <p id="resultadoPositivo">Resultado:</p>
+    </div>
+
+    <div class="autenticadorIdade">
+      <h2>Teste 2, Autenticador de Idade</h2>
+      <label for="">Digite sua idade</label>
+      <input type="number" id="idade" min="1" max="99" />
+      <button onclick="autenticadorIdade()">Confirmar</button>
+      <p id="acesso">Acesso: </p>
+    </div>
+
+    <div class="notaEscolar">
+        <h2>Teste 3, Nota Escolar</h2>
+        <label for="">Sua nota:</label>
+        <input type="number" name="nota" id="notaEscolar" min="0" max="10">
+        <button onclick="notaEscolar()">Verificar</button>
+        <p id="aprovacao">Resultado</p>
+    </div>
+
     <script src="scripts.js"></script>
-</body>
+  </body>
 </html>
