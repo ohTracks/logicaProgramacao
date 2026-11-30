@@ -18,7 +18,7 @@
     <div class="autenticadorIdade">
       <h2>Teste 2, Autenticador de Idade</h2>
       <label for="">Digite sua idade</label>
-      <input type="number" id="idade" min="1" max="99" />
+      <input type="number" id="idade1" min="1" max="99" />
       <button onclick="autenticadorIdade()">Confirmar</button>
       <p id="acesso">Acesso: </p>
     </div>
@@ -34,11 +34,34 @@
     <div class="nomeESenha">
       <h2>Teste 4, Nome e Senha</h2>
       <Label for="">Nome:</Label>
-      <input type="text" id="nome">
+      <input type="text" id="nome1">
       <label for="">Senha: </label>
-      <input type="text" id="senha">
+      <input type="text" id="senha1">
       <button onclick="nomeESenha()">Log In</button>
       <p id="login"></p>
+    </div>
+
+    <div class="criarPerfil">
+      <h2>Teste 5, Criar perfil válido</h2>
+      <label for="nome">Digite seu nome: </label>
+      <input type="text" id="nome">
+      <label for="idade">Digite sua idade: </label>
+      <input type="number" id="idade" min="1" max="99">
+      <label for="salario">Informe seu salario</label>
+      <select name="salario" id="salario" >
+        <option value="" disabled selected >Selecione</option>
+        <option value="menos $5000">menos de $5,000</option>
+        <option value="$5000 a $7000">$5,000 a $7,000</option>
+        <option value="$7000 a $10000">$7,000 a $10,000</option>
+      </select>
+      <label for="">Genero: </label>
+      <select name="genero" id="genero">
+        <option value="" disabled selected>Selecione</option>
+        <option value="masculino">Masculino</option>
+        <option value="feminino">Feminino</option>
+      </select>
+      <button onclick="validarPerfil()">Validar perfil</button>
+      <p id="perfilValido"></p>
     </div>
     <script src="scripts.js"></script>
   </body>
