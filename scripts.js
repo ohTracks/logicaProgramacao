@@ -30,3 +30,14 @@ function notaEscolar(){
         document.getElementById("aprovacao").textContent = "Reprovado"
     }
 }
+
+function nomeESenha(){
+    const nome = document.getElementById("nome").value.trim;
+    const senha = document.getElementById("senha").value.trim;
+
+    if (nome != senha) {
+        document.getElementById("login").textContent = "Log in efetuado";
+    } else {
+        document.getElementById("login").textContent = "A senha deve ser diferente do nome";     
+    }
+}
