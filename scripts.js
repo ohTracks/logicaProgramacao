@@ -47,7 +47,7 @@ function nomeESenha() {
   }
 }
 
-function validarPerfil() {
+function validarPerfil() { // ai-assisted
   const nome = document.getElementById("nome").value.trim();
   const idade = Number(document.getElementById("idade").value);
   const salario = document.getElementById("salario").value;
